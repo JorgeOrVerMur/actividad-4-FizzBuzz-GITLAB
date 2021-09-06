@@ -35,7 +35,7 @@ public class profesor {
                         if (i % 5 == 0) 
                             System.out.println(i+"=buzz ");
                         else
-                            System.out.println(i + " "); 
+                            System.out.println(i + " ");  
       }
 	}
 }
